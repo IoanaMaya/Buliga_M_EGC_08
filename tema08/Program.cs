@@ -1,0 +1,7 @@
+using Egc;
+//ioana.buliga@student.usv.ro
+
+// Program.cs conține DOAR inițializarea aplicației:
+// creăm fereastra (clasa Game) și pornim bucla principală.
+using var game = new Game(1024, 640, "EGC – Laborator 08");
+game.Run();
